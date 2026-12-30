@@ -1,0 +1,17 @@
+{
+ "water_heat": {
+  "value": 230.1351437748961,
+  "model": "IAPWS-95",
+  "seconds": 0.008
+ },
+ "water_boil": {
+  "value": 2591.2645058439084,
+  "model": "IAPWS-95",
+  "seconds": 0.008
+ },
+ "water_pump": {
+  "value": 5.330931296282226,
+  "model": "IAPWS-95",
+  "seconds": 0.007
+ }
+}

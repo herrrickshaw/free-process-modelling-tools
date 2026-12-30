@@ -1,0 +1,37 @@
+{
+ "water_heat": {
+  "value": 229.97179192745685,
+  "model": "built-in water (Reynolds)",
+  "seconds": 0.013
+ },
+ "water_boil": {
+  "value": 2591.352797117779,
+  "model": "built-in water (Reynolds)",
+  "seconds": 0.005
+ },
+ "water_pump": {
+  "value": 5.330532880946993,
+  "model": "built-in water (Reynolds)",
+  "seconds": 0.006
+ },
+ "ch4_density": {
+  "value": 57.72031383205207,
+  "model": "built-in methane (Reynolds)",
+  "seconds": 0.0
+ },
+ "ch4_compress": {
+  "value": 397.94464392870043,
+  "model": "built-in methane (Reynolds)",
+  "seconds": 0.0
+ },
+ "ch4_valve": {
+  "value": 12.069209528891747,
+  "model": "built-in methane (Reynolds)",
+  "seconds": 0.001
+ },
+ "wgs_eq": {
+  "value": 0.6725827525770891,
+  "model": "ideal gas, GRI-Mech 3.0",
+  "seconds": 0.027
+ }
+}

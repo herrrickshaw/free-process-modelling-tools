@@ -1,0 +1,32 @@
+{
+ "water_heat": {
+  "value": 231.89992725171882,
+  "model": "Raoult's law package",
+  "seconds": 13.706
+ },
+ "water_boil": {
+  "value": 2600.497216563509,
+  "model": "Raoult's law package",
+  "seconds": 12.789
+ },
+ "water_pump": {
+  "value": 5.335359285671136,
+  "model": "Raoult's law package",
+  "seconds": 14.888
+ },
+ "ch4_compress": {
+  "value": 397.6921734336159,
+  "model": "Peng-Robinson",
+  "seconds": 19.795
+ },
+ "ch4_valve": {
+  "value": 10.498066754609226,
+  "model": "Peng-Robinson",
+  "seconds": 23.216
+ },
+ "c567_flash": {
+  "value": 0.4118232812442728,
+  "model": "Peng-Robinson",
+  "seconds": 20.279
+ }
+}

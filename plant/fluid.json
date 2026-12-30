@@ -1,0 +1,295 @@
+{
+ "source": "Extracted from simulations/optimisation.dwxmz in github.com/andr1976/dwsim-paper (MIT licence, (c) 2021 Anders Andreasen)",
+ "feed": {
+  "molar_flow_mol_s": 2222.222222222222,
+  "T_K": 333.15
+ },
+ "compounds": [
+  {
+   "name": "Carbon dioxide",
+   "pseudo": false,
+   "MW": 44.0095,
+   "Tc_K": 304.21,
+   "Pc_Pa": 7383000.0,
+   "omega": 0.223621,
+   "Vc_m3_kmol": 0.094,
+   "Tb_K": 0.0,
+   "SG": null,
+   "z": 0.0158987724399561
+  },
+  {
+   "name": "Methane",
+   "pseudo": false,
+   "MW": 16.04246,
+   "Tc_K": 190.56,
+   "Pc_Pa": 4599000.0,
+   "omega": 0.011,
+   "Vc_m3_kmol": 0.0986,
+   "Tb_K": 111.66,
+   "SG": null,
+   "z": 0.525566631477295
+  },
+  {
+   "name": "Ethane",
+   "pseudo": false,
+   "MW": 30.06904,
+   "Tc_K": 305.32,
+   "Pc_Pa": 4872000.0,
+   "omega": 0.099,
+   "Vc_m3_kmol": 0.1455,
+   "Tb_K": 184.55,
+   "SG": null,
+   "z": 0.062495174685362
+  },
+  {
+   "name": "Propane",
+   "pseudo": false,
+   "MW": 44.09562,
+   "Tc_K": 369.83,
+   "Pc_Pa": 4248000.0,
+   "omega": 0.152,
+   "Vc_m3_kmol": 0.2,
+   "Tb_K": 231.02,
+   "SG": null,
+   "z": 0.0423967265065496
+  },
+  {
+   "name": "Isobutane",
+   "pseudo": false,
+   "MW": 58.1222,
+   "Tc_K": 407.85,
+   "Pc_Pa": 3640000.0,
+   "omega": 0.186,
+   "Vc_m3_kmol": 0.2627,
+   "Tb_K": 261.34,
+   "SG": null,
+   "z": 0.00855933912490719
+  },
+  {
+   "name": "N-butane",
+   "pseudo": false,
+   "MW": 58.1222,
+   "Tc_K": 425.12,
+   "Pc_Pa": 3796000.0,
+   "omega": 0.199,
+   "Vc_m3_kmol": 0.255,
+   "Tb_K": 272.66,
+   "SG": null,
+   "z": 0.0221982860482406
+  },
+  {
+   "name": "Isopentane",
+   "pseudo": false,
+   "MW": 72.14878,
+   "Tc_K": 460.39,
+   "Pc_Pa": 3381000.0,
+   "omega": 0.229,
+   "Vc_m3_kmol": 0.3083,
+   "Tb_K": 300.99,
+   "SG": null,
+   "z": 0.0112991275831135
+  },
+  {
+   "name": "N-pentane",
+   "pseudo": false,
+   "MW": 72.14878,
+   "Tc_K": 469.7,
+   "Pc_Pa": 3370000.0,
+   "omega": 0.251,
+   "Vc_m3_kmol": 0.311,
+   "Tb_K": 309.22,
+   "SG": null,
+   "z": 0.0126990194960655
+  },
+  {
+   "name": "C_4832_NBP_508",
+   "pseudo": true,
+   "MW": 412.7900085,
+   "Tc_K": 923.3250732,
+   "Pc_Pa": 1323426.66,
+   "omega": 0.972250462,
+   "Vc_m3_kmol": 1.228520155,
+   "Tb_K": 738.6891479,
+   "SG": 0.988154205449296,
+   "z": 0.0304976452464566
+  },
+  {
+   "name": "C_6790_NBP_424",
+   "pseudo": true,
+   "MW": 334.9200134,
+   "Tc_K": 847.6084595,
+   "Pc_Pa": 1441561.67,
+   "omega": 0.815706432,
+   "Vc_m3_kmol": 1.084241748,
+   "Tb_K": 662.9780884,
+   "SG": 0.931978123454909,
+   "z": 0.0290977533335046
+  },
+  {
+   "name": "C_5457_NBP_358",
+   "pseudo": true,
+   "MW": 274.3399963,
+   "Tc_K": 790.6665649,
+   "Pc_Pa": 1634235.986,
+   "omega": 0.687042654,
+   "Vc_m3_kmol": 0.929030955,
+   "Tb_K": 602.7669678,
+   "SG": 0.896280573342938,
+   "z": 0.0496961629097999
+  },
+  {
+   "name": "C_4175_NBP_286",
+   "pseudo": true,
+   "MW": 215.9400024,
+   "Tc_K": 727.1132813,
+   "Pc_Pa": 1902780.176,
+   "omega": 0.559401453,
+   "Vc_m3_kmol": 0.763594627,
+   "Tb_K": 537.3348389,
+   "SG": 0.8552116050323,
+   "z": 0.0633951052008312
+  },
+  {
+   "name": "C_1786_NBP_223",
+   "pseudo": true,
+   "MW": 164.7799988,
+   "Tc_K": 668.0386963,
+   "Pc_Pa": 2163485.742,
+   "omega": 0.465432316,
+   "Vc_m3_kmol": 0.635862648,
+   "Tb_K": 480.4920959,
+   "SG": 0.810785500347496,
+   "z": 0.0653949507907628
+  },
+  {
+   "name": "C_3997_NBP_177",
+   "pseudo": true,
+   "MW": 133.63,
+   "Tc_K": 624.3499,
+   "Pc_Pa": 2304150.0,
+   "omega": 0.40213719,
+   "Vc_m3_kmol": 0.546377301,
+   "Tb_K": 439.4598083,
+   "SG": 0.777773659334859,
+   "z": 0.0165987183964322
+  },
+  {
+   "name": "C_4864_NBP_151",
+   "pseudo": true,
+   "MW": 120.4,
+   "Tc_K": 599.4683,
+   "Pc_Pa": 2591273.0,
+   "omega": 0.363076,
+   "Vc_m3_kmol": 0.494024,
+   "Tb_K": 415.6783,
+   "SG": 0.761547500193054,
+   "z": 0.0127990117755622
+  },
+  {
+   "name": "C_7282_NBP_126",
+   "pseudo": true,
+   "MW": 108.47,
+   "Tc_K": 575.6034,
+   "Pc_Pa": 2789955.0,
+   "omega": 0.326516,
+   "Vc_m3_kmol": 0.446978,
+   "Tb_K": 393.18,
+   "SG": 0.745992768326082,
+   "z": 0.00850934298515889
+  },
+  {
+   "name": "N-hexane",
+   "pseudo": false,
+   "MW": 86.17536,
+   "Tc_K": 507.6,
+   "Pc_Pa": 3025000.0,
+   "omega": 0.297,
+   "Vc_m3_kmol": 0.368,
+   "Tb_K": 341.88,
+   "SG": null,
+   "z": 0.0228982320000024
+  }
+ ],
+ "kij": [
+  [
+   "Methane",
+   "Carbon dioxide",
+   0.1
+  ],
+  [
+   "Carbon dioxide",
+   "Ethane",
+   0.1298
+  ],
+  [
+   "Carbon dioxide",
+   "Propane",
+   0.135
+  ],
+  [
+   "Carbon dioxide",
+   "Isobutane",
+   0.1298
+  ],
+  [
+   "Carbon dioxide",
+   "N-butane",
+   0.1298
+  ],
+  [
+   "Carbon dioxide",
+   "Isopentane",
+   0.125
+  ],
+  [
+   "Carbon dioxide",
+   "N-pentane",
+   0.125
+  ],
+  [
+   "Carbon dioxide",
+   "N-hexane",
+   0.125
+  ],
+  [
+   "Carbon dioxide",
+   "C_7282_NBP_126",
+   0.101
+  ],
+  [
+   "Carbon dioxide",
+   "C_4864_NBP_151",
+   0.101
+  ],
+  [
+   "Carbon dioxide",
+   "C_3997_NBP_177",
+   0.101
+  ],
+  [
+   "Carbon dioxide",
+   "C_1786_NBP_223",
+   0.101
+  ],
+  [
+   "Carbon dioxide",
+   "C_4175_NBP_286",
+   0.101
+  ],
+  [
+   "Carbon dioxide",
+   "C_5457_NBP_358",
+   0.101
+  ],
+  [
+   "Carbon dioxide",
+   "C_6790_NBP_424",
+   0.101
+  ],
+  [
+   "Carbon dioxide",
+   "C_4832_NBP_508",
+   0.101
+  ]
+ ]
+}

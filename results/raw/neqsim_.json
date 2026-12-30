@@ -1,0 +1,52 @@
+{
+ "water_heat": {
+  "value": 230.06230430429633,
+  "model": "IAPWS-IF97",
+  "seconds": 2.992
+ },
+ "water_boil": {
+  "value": 2591.235678960701,
+  "model": "IAPWS-IF97",
+  "seconds": 0.083
+ },
+ "water_pump": {
+  "value": 5.330930108550703,
+  "model": "IAPWS-IF97",
+  "seconds": 0.24
+ },
+ "ch4_density": {
+  "value": 58.474105500840444,
+  "model": "Peng-Robinson",
+  "seconds": 0.122
+ },
+ "ch4_compress": {
+  "value": 397.582599027796,
+  "model": "Peng-Robinson",
+  "seconds": 0.208
+ },
+ "ch4_valve": {
+  "value": 10.470267263601897,
+  "model": "Peng-Robinson",
+  "seconds": 0.211
+ },
+ "hx_ua": {
+  "value": 185.70275128687604,
+  "model": "IAPWS-IF97",
+  "seconds": 0.147
+ },
+ "c567_flash": {
+  "value": 0.41516675450782303,
+  "model": "Peng-Robinson",
+  "seconds": 0.191
+ },
+ "wgs_eq": {
+  "value": 0.6633675859827058,
+  "model": "SRK, Gibbs reactor",
+  "seconds": 1.095
+ },
+ "pipe_dp": {
+  "value": 156.91887482954064,
+  "model": "Beggs-Brill; SRK water density",
+  "seconds": 0.21
+ }
+}

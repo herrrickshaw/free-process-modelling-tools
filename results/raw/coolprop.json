@@ -1,0 +1,37 @@
+{
+ "water_heat": {
+  "value": 230.13514377488755,
+  "model": "IAPWS-95",
+  "seconds": 0.007
+ },
+ "water_boil": {
+  "value": 2591.264505843906,
+  "model": "IAPWS-95",
+  "seconds": 0.0
+ },
+ "water_pump": {
+  "value": 5.33093129512233,
+  "model": "IAPWS-95",
+  "seconds": 0.001
+ },
+ "ch4_density": {
+  "value": 57.68612046253685,
+  "model": "Setzmann-Wagner",
+  "seconds": 0.0
+ },
+ "ch4_compress": {
+  "value": 398.0462104198157,
+  "model": "Setzmann-Wagner",
+  "seconds": 0.002
+ },
+ "ch4_valve": {
+  "value": 11.990713361203746,
+  "model": "Setzmann-Wagner",
+  "seconds": 0.0
+ },
+ "c567_flash": {
+  "value": 0.4203560339741113,
+  "model": "Peng-Robinson",
+  "seconds": 0.015
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "water_heat": {
+  "value": 230.13514377488755,
+  "model": "CoolProp water",
+  "seconds": 0.086
+ },
+ "water_boil": {
+  "value": 2591.264505843906,
+  "model": "CoolProp water",
+  "seconds": 0.034
+ },
+ "water_pump": {
+  "value": 5.330931296239141,
+  "model": "CoolProp water",
+  "seconds": 0.042
+ },
+ "ch4_compress": {
+  "value": 398.04621041981574,
+  "model": "CoolProp methane",
+  "seconds": 0.072
+ },
+ "ch4_valve": {
+  "value": 11.990713361203746,
+  "model": "CoolProp methane",
+  "seconds": 0.053
+ },
+ "hx_ua": {
+  "value": 172.11496698506713,
+  "model": "CoolProp water",
+  "seconds": 0.09
+ },
+ "pipe_dp": {
+  "value": 137.2600598434077,
+  "model": "Darcy, CoolProp water",
+  "seconds": 0.072
+ }
+}

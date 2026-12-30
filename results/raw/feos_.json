@@ -1,0 +1,12 @@
+{
+ "ch4_density": {
+  "value": 58.612201803126375,
+  "model": "PC-SAFT",
+  "seconds": 0.01
+ },
+ "c567_flash": {
+  "value": 0.4159106358913892,
+  "model": "PC-SAFT",
+  "seconds": 0.002
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "water_heat": {
+  "value": 230.1351437754183,
+  "model": "IAPWS-95",
+  "seconds": 0.149
+ },
+ "water_boil": {
+  "value": 2591.2645058448284,
+  "model": "IAPWS-95",
+  "seconds": 0.131
+ },
+ "water_pump": {
+  "value": 5.330499704177686,
+  "model": "IAPWS-95, incompressible pump work",
+  "seconds": 0.182
+ },
+ "ch4_density": {
+  "value": 59.59241331909511,
+  "model": "Peng-Robinson",
+  "seconds": 0.053
+ },
+ "hx_ua": {
+  "value": 172.11401611599698,
+  "model": "IAPWS-95, LMTD",
+  "seconds": 0.4
+ },
+ "c567_flash": {
+  "value": 0.42626420041601004,
+  "model": "Peng-Robinson",
+  "seconds": 2.334
+ }
+}

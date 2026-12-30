@@ -1,0 +1,32 @@
+{
+ "water_heat": {
+  "value": 230.1349662469889,
+  "model": "default package",
+  "seconds": 0.033
+ },
+ "water_boil": {
+  "value": 2589.575747491837,
+  "model": "default package",
+  "seconds": 0.008
+ },
+ "ch4_density": {
+  "value": 57.24704097701144,
+  "model": "default package",
+  "seconds": 0.012
+ },
+ "ch4_compress": {
+  "value": 398.56399127182266,
+  "model": "default package (ideal gas)",
+  "seconds": 0.017
+ },
+ "ch4_valve": {
+  "value": 25.0,
+  "model": "default package (ideal enthalpy)",
+  "seconds": 0.008
+ },
+ "c567_flash": {
+  "value": 0.4321967229603625,
+  "model": "default package (Dortmund UNIFAC)",
+  "seconds": 0.548
+ }
+}

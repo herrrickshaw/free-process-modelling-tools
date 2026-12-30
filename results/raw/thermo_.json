@@ -1,0 +1,52 @@
+{
+ "water_heat": {
+  "value": 230.13499048156214,
+  "model": "IAPWS-95",
+  "seconds": 0.001
+ },
+ "water_boil": {
+  "value": 2591.2627797995706,
+  "model": "IAPWS-95",
+  "seconds": 0.0
+ },
+ "water_pump": {
+  "value": 5.330927745394486,
+  "model": "IAPWS-95",
+  "seconds": 0.002
+ },
+ "ch4_density": {
+  "value": 59.59294225290618,
+  "model": "Peng-Robinson",
+  "seconds": 0.005
+ },
+ "ch4_compress": {
+  "value": 397.7772566565798,
+  "model": "Peng-Robinson",
+  "seconds": 0.003
+ },
+ "ch4_valve": {
+  "value": 10.449018854898213,
+  "model": "Peng-Robinson",
+  "seconds": 0.003
+ },
+ "hx_ua": {
+  "value": 172.11397974109394,
+  "model": "IAPWS-95 with ht effectiveness-NTU",
+  "seconds": 0.029
+ },
+ "c567_flash": {
+  "value": 0.4199011440149836,
+  "model": "Peng-Robinson",
+  "seconds": 0.008
+ },
+ "wgs_eq": {
+  "value": 0.6725322892404502,
+  "model": "ideal gas, chemicals formation data",
+  "seconds": 0.227
+ },
+ "pipe_dp": {
+  "value": 160.08081649379847,
+  "model": "fluids friction_factor",
+  "seconds": 0.0
+ }
+}

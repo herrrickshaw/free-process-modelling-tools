@@ -1,0 +1,75 @@
+tool,task,reference,value,unit,difference,difference_unit,verdict,model
+NeqSim,water_heat,230.13514,230.062,kW,-0.0316,%,within,IAPWS-IF97
+NeqSim,water_boil,2591.26451,2591.24,kW,-0.00111,%,within,IAPWS-IF97
+NeqSim,water_pump,5.33093,5.33093,kW,2.04e-06,%,within,IAPWS-IF97
+NeqSim,ch4_density,57.68612,58.4741,kg/m3,1.37,%,within,Peng-Robinson
+NeqSim,ch4_compress,398.04621,397.583,kW,-0.116,%,within,Peng-Robinson
+NeqSim,ch4_valve,11.9907,10.4703,C,-1.52,C,outside,Peng-Robinson
+NeqSim,hx_ua,172.11497,185.703,kW,7.89,%,outside,IAPWS-IF97
+NeqSim,c567_flash,0.43298,0.415167,mol/mol,-4.11,%,within,Peng-Robinson
+NeqSim,wgs_eq,0.67278,0.663368,mol/mol,-1.4,%,within,"SRK, Gibbs reactor"
+NeqSim,pipe_dp,160.077,156.919,kPa,-1.97,%,within,Beggs-Brill; SRK water density
+DWSIM (recorded),water_heat,230.13514,230.062,kW,-0.0316,%,within,Steam Tables
+DWSIM (recorded),water_boil,2591.26451,2591.24,kW,-0.00111,%,within,Steam Tables
+DWSIM (recorded),water_pump,5.33093,5.33141,kW,0.00892,%,within,Steam Tables
+DWSIM (recorded),ch4_compress,398.04621,397.687,kW,-0.0902,%,within,Peng-Robinson
+DWSIM (recorded),ch4_valve,11.9907,10.4988,C,-1.49,C,outside,Peng-Robinson
+DWSIM (recorded),hx_ua,172.11497,172.102,kW,-0.00732,%,within,Steam Tables
+DWSIM (recorded),c567_flash,0.43298,0.41182,mol/mol,-4.89,%,within,Peng-Robinson
+DWSIM (recorded),wgs_eq,0.67278,0.673125,mol/mol,0.0512,%,within,Peng-Robinson
+IDAES,water_heat,230.13514,230.135,kW,1.64e-06,%,within,IAPWS-95
+IDAES,water_boil,2591.26451,2591.26,kW,-1.6e-07,%,within,IAPWS-95
+IDAES,water_pump,5.33093,5.3305,kW,-0.00807,%,within,"IAPWS-95, incompressible pump work"
+IDAES,ch4_density,57.68612,59.5924,kg/m3,3.3,%,outside,Peng-Robinson
+IDAES,hx_ua,172.11497,172.114,kW,-0.000554,%,within,"IAPWS-95, LMTD"
+IDAES,c567_flash,0.43298,0.426264,mol/mol,-1.55,%,within,Peng-Robinson
+OpenModelica + OMChemSim,water_heat,230.13514,231.9,kW,0.767,%,outside,Raoult's law package
+OpenModelica + OMChemSim,water_boil,2591.26451,2600.5,kW,0.356,%,within,Raoult's law package
+OpenModelica + OMChemSim,water_pump,5.33093,5.33536,kW,0.0831,%,within,Raoult's law package
+OpenModelica + OMChemSim,ch4_compress,398.04621,397.692,kW,-0.0889,%,within,Peng-Robinson
+OpenModelica + OMChemSim,ch4_valve,11.9907,10.4981,C,-1.49,C,outside,Peng-Robinson
+OpenModelica + OMChemSim,c567_flash,0.43298,0.411823,mol/mol,-4.89,%,within,Peng-Robinson
+BioSTEAM,water_heat,230.13514,230.135,kW,-7.55e-05,%,within,default package
+BioSTEAM,water_boil,2591.26451,2589.58,kW,-0.0652,%,within,default package
+BioSTEAM,ch4_density,57.68612,57.247,kg/m3,-0.761,%,within,default package
+BioSTEAM,ch4_compress,398.04621,398.564,kW,0.13,%,within,default package (ideal gas)
+BioSTEAM,ch4_valve,11.9907,25,C,13,C,outside,default package (ideal enthalpy)
+BioSTEAM,c567_flash,0.43298,0.432197,mol/mol,-0.181,%,within,default package (Dortmund UNIFAC)
+TESPy,water_heat,230.13514,230.135,kW,1.64e-06,%,within,CoolProp water
+TESPy,water_boil,2591.26451,2591.26,kW,-1.6e-07,%,within,CoolProp water
+TESPy,water_pump,5.33093,5.33093,kW,2.43e-05,%,within,CoolProp water
+TESPy,ch4_compress,398.04621,398.046,kW,1.05e-07,%,same equation as reference,CoolProp methane
+TESPy,ch4_valve,11.9907,11.9907,C,1.34e-05,C,same equation as reference,CoolProp methane
+TESPy,hx_ua,172.11497,172.115,kW,-1.75e-06,%,within,CoolProp water
+TESPy,pipe_dp,160.077,137.26,kPa,-14.3,%,outside,"Darcy, CoolProp water"
+thermo + fluids + ht,water_heat,230.13514,230.135,kW,-6.5e-05,%,within,IAPWS-95
+thermo + fluids + ht,water_boil,2591.26451,2591.26,kW,-6.68e-05,%,within,IAPWS-95
+thermo + fluids + ht,water_pump,5.33093,5.33093,kW,-4.23e-05,%,within,IAPWS-95
+thermo + fluids + ht,ch4_density,57.68612,59.5929,kg/m3,3.31,%,outside,Peng-Robinson
+thermo + fluids + ht,ch4_compress,398.04621,397.777,kW,-0.0676,%,within,Peng-Robinson
+thermo + fluids + ht,ch4_valve,11.9907,10.449,C,-1.54,C,outside,Peng-Robinson
+thermo + fluids + ht,hx_ua,172.11497,172.114,kW,-0.000575,%,within,IAPWS-95 with ht effectiveness-NTU
+thermo + fluids + ht,c567_flash,0.43298,0.419901,mol/mol,-3.02,%,within,Peng-Robinson
+thermo + fluids + ht,wgs_eq,0.67278,0.672532,mol/mol,-0.0368,%,within,"ideal gas, chemicals formation data"
+thermo + fluids + ht,pipe_dp,160.077,160.081,kPa,0.00238,%,within,fluids friction_factor
+Cantera,water_heat,230.13514,229.972,kW,-0.071,%,within,built-in water (Reynolds)
+Cantera,water_boil,2591.26451,2591.35,kW,0.00341,%,within,built-in water (Reynolds)
+Cantera,water_pump,5.33093,5.33053,kW,-0.00745,%,within,built-in water (Reynolds)
+Cantera,ch4_density,57.68612,57.7203,kg/m3,0.0593,%,within,built-in methane (Reynolds)
+Cantera,ch4_compress,398.04621,397.945,kW,-0.0255,%,within,built-in methane (Reynolds)
+Cantera,ch4_valve,11.9907,12.0692,C,0.0785,C,within,built-in methane (Reynolds)
+Cantera,wgs_eq,0.67278,0.672583,mol/mol,-0.0293,%,within,"ideal gas, GRI-Mech 3.0"
+CoolProp,water_heat,230.13514,230.135,kW,1.64e-06,%,within,IAPWS-95
+CoolProp,water_boil,2591.26451,2591.26,kW,-1.6e-07,%,within,IAPWS-95
+CoolProp,water_pump,5.33093,5.33093,kW,2.43e-05,%,within,IAPWS-95
+CoolProp,ch4_density,57.68612,57.6861,kg/m3,8.02e-07,%,same equation as reference,Setzmann-Wagner
+CoolProp,ch4_compress,398.04621,398.046,kW,1.05e-07,%,same equation as reference,Setzmann-Wagner
+CoolProp,ch4_valve,11.9907,11.9907,C,1.34e-05,C,same equation as reference,Setzmann-Wagner
+CoolProp,c567_flash,0.43298,0.420356,mol/mol,-2.92,%,within,Peng-Robinson
+iapws,water_heat,230.13514,230.135,kW,1.64e-06,%,within,IAPWS-95
+iapws,water_boil,2591.26451,2591.26,kW,-1.6e-07,%,within,IAPWS-95
+iapws,water_pump,5.33093,5.33093,kW,2.43e-05,%,within,IAPWS-95
+FeOs,ch4_density,57.68612,58.6122,kg/m3,1.61,%,within,PC-SAFT
+FeOs,c567_flash,0.43298,0.415911,mol/mol,-3.94,%,within,PC-SAFT
+teqp,ch4_density,57.68612,59.5929,kg/m3,3.31,%,outside,Peng-Robinson
+pandapipes,pipe_dp,160.077,160.121,kPa,0.0275,%,within,Colebrook

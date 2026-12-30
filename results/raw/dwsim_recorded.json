@@ -1,0 +1,50 @@
+{
+ "water_heat": {
+  "value": 230.0623043042964,
+  "model": "Steam Tables",
+  "recorded": "2026-11-20",
+  "case": "water-heater-cooler-tutorial"
+ },
+ "water_boil": {
+  "value": 2591.2356810194233,
+  "model": "Steam Tables",
+  "recorded": "2026-11-20",
+  "case": "water-heater-cooler-tutorial"
+ },
+ "water_pump": {
+  "value": 5.331405595454299,
+  "model": "Steam Tables",
+  "recorded": "2026-11-21",
+  "case": "water-pump-constructed"
+ },
+ "ch4_compress": {
+  "value": 397.6871574119936,
+  "model": "Peng-Robinson",
+  "recorded": "2026-11-21",
+  "case": "methane-compressor-constructed"
+ },
+ "ch4_valve": {
+  "value": 10.498816659883971,
+  "model": "Peng-Robinson",
+  "recorded": "2026-11-21",
+  "case": "methane-valve-isenthalpic-constructed"
+ },
+ "hx_ua": {
+  "value": 172.10237287008945,
+  "model": "Steam Tables",
+  "recorded": "2026-11-21",
+  "case": "water-counter-current-exchanger-tutorial"
+ },
+ "c567_flash": {
+  "value": 0.4118196574998963,
+  "model": "Peng-Robinson",
+  "recorded": "2026-11-20",
+  "case": "pentane-hexane-heptane-flash-fossee-exp7"
+ },
+ "wgs_eq": {
+  "value": 0.6731245098207368,
+  "model": "Peng-Robinson",
+  "recorded": "2026-11-20",
+  "case": "water-gas-shift-equilibrium-reactor-fossee-exp4"
+ }
+}
