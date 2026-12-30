@@ -1,12 +1,13 @@
 # Free and open-source process modelling tools: a list and a benchmark
 
-What free tools can you use instead of, or alongside, Aspen HYSYS for process modelling, and do they give the same answers? This repo lists them, runs 12 of them on the same ten small tasks (plus recorded DWSIM results), and rebuilds a published 100-case oil and gas plant study to compare with HYSYS.
+What free tools can you use instead of, or alongside, Aspen HYSYS for process modelling, and do they give the same answers? This repo lists them, runs 12 of them on the same ten small tasks (plus recorded DWSIM results), rebuilds a published 100-case oil and gas plant study to compare with HYSYS, and runs a 22-stage distillation column against Aspen Plus.
 
 Runs were made on 30 December 2026 on Linux. **These are engineering checks, not certified design.** Check any tool against your own data before relying on it.
 
 ## Main results
 
 - **An oil and gas plant can be modelled with free tools to within about 0.1% of HYSYS on average.** Over 100 cases, Peng-Robinson flashes from NeqSim solved 99, with mean differences of 0.03% in oil flow, 0.09% in power and 0.10% in vapour pressure.
+- **A demanding distillation column matches Aspen Plus to within 0.25 mol% purity** in all three free routes tried: OpenModelica, BioSTEAM and `thermo`. Getting it to converge took work.
 - **For water and steam, almost every tool agrees with the reference to within 0.1%.** Use steam tables, not a cubic equation of state.
 - **The choice of equation matters more than the choice of tool.** Every Peng-Robinson result for methane throttling is about 1.5 °C too cold, whichever tool ran it. Reference equations fix that.
 - **Some defaults can mislead.** See [things to watch](#things-to-watch).
@@ -20,7 +21,7 @@ Runs were made on 30 December 2026 on Linux. **These are engineering checks, not
 | Optimisation and equation-oriented models | IDAES |
 | Biorefineries with costing | BioSTEAM |
 | Dynamic and control models | OpenModelica; NeqSim and DWSIM also run dynamics |
-| Distillation columns | ChemSep LITE (inside COCO or alone); DWSIM |
+| Distillation columns | ChemSep LITE (inside COCO or alone) or DWSIM, neither tested here; BioSTEAM or OMChemSim, both tested |
 | Power, steam and heat-pump cycles | TESPy |
 | Reaction equilibrium and kinetics | Cantera |
 | Properties and phase behaviour in Python | `thermo`, CoolProp, FeOs, teqp |
@@ -139,6 +140,32 @@ The plant is from A. Andreasen, [*Evaluation of an open-source chemical process 
 - **Vapour pressure outlier:** the largest difference, about 1.6%, is on case 31 for NeqSim, `thermo` and the DWSIM rerun alike, so that one HYSYS value may be the odd one out.
 - **Published DWSIM results:** rows marked unsolved, or identical to the row before, are left out.
 
+## Benchmark 3: distillation column against Aspen Plus
+
+Phenol is added to a column to separate methylcyclohexane (MCH) from toluene, which boil too close together for ordinary distillation. It has 22 stages, two feeds, a total condenser, a reflux ratio of 8 and 200 lbmol/h of distillate, with the original UNIFAC model. The case and the Aspen Plus answers come from AspenTech's *Getting Started Building and Running a Process Model* (2006.5), chapters 2 and 3.
+
+MCH purity of the distillate, with the difference from Aspen Plus in mol% in brackets:
+
+<!-- COLUMN -->
+| Phenol, lbmol/h | Aspen Plus | OpenModelica + OMChemSim | BioSTEAM | `thermo` + solver in this repo |
+|---|---|---|---|---|
+| 1200 | 97.26% | 97.26% (-0.00) | 97.42% (+0.17) | 97.51% (+0.25) |
+| 1300 | 97.53% | 97.54% (+0.00) | 97.67% (+0.14) | 97.77% (+0.24) |
+| 1400 | 97.77% | 97.77% (+0.00) | 97.88% (+0.11) | 97.99% (+0.22) |
+| 1500 | 97.97% | 97.98% (+0.01) | 98.05% (+0.08) | 98.18% (+0.21) |
+| 1600 | 98.14% | 98.15% (+0.01) | 98.21% (+0.06) | 98.34% (+0.20) |
+| 1700 | 98.29% | 98.30% (+0.01) | 98.34% (+0.04) | 98.48% (+0.19) |
+| 1800 | 98.42% | 98.43% (+0.01) | 98.45% (+0.03) | 98.60% (+0.18) |
+| 1900 | 98.53% | 98.54% (+0.01) | 98.55% (+0.01) | 98.70% (+0.17) |
+| 2000 | 98.63% | 98.64% (+0.01) | 98.64% (+0.00) | 98.79% (+0.16) |
+<!-- /COLUMN -->
+
+- **OpenModelica with OMChemSim:** the column model worked, but OMChemSim's own UNIFAC package didn't. It uses older variable names than the columns, so the same equations are supplied as a function here. That function matches `thermo` to 14 digits. The 2000 lbmol/h point needed start values from a lower rate.
+- **BioSTEAM:** didn't converge from a cold start with any one of its four algorithms, and some runs returned a wrong answer without an error. Chaining the algorithms solved it. Always check the distillate flow and temperatures.
+- **`thermo`:** has no column model. A small Newton solver in this repo uses its UNIFAC, vapour pressures and enthalpies, as an independent check.
+- **Why they differ:** the model form is the same, so the remaining gaps are most likely from vapour pressure and enthalpy data.
+- **Not run:** NeqSim 3.32.0 has a column, but phenol isn't in its compound database. IDAES and DWSIM have columns that weren't tried on this case. COCO and ChemSep LITE, the natural tools for this job, need Windows.
+
 ## Run it yourself
 
 ```bash
@@ -148,6 +175,7 @@ python bench/run_one.py neqsim_        # any file name in bench/adapters
 python bench/score.py                  # rebuilds the tables above
 python plant/run_study.py NeqSim results/plant_neqsim.csv
 python plant/score_plant.py
+python column/run_column.py biosteam   # or thermo, openmodelica
 python -m unittest discover tests
 ```
 
@@ -157,11 +185,11 @@ To add a tool, copy an adapter, define the tasks it can do and run it.
 
 ## Limits
 
-- Ten simple tasks can't rank whole simulators. Columns, electrolytes, solids and dynamics are not tested.
+- Ten simple tasks can't rank whole simulators. Only one column is tested, and electrolytes, solids and dynamics are not.
 - One person's setup of each tool: a better configuration may do better. Corrections are welcome.
 - COCO and ChemSep LITE are described from their websites and were not run.
 - DWSIM numbers come from [process-sim-bridge-public](https://github.com/herrrickshaw/process-sim-bridge-public), run in November 2026 on version 10.2.16 for the plant.
 
 ## Licence and credits
 
-The code is under the MIT licence. Files in `plant/data` and the fluid in `plant/fluid.json` come from [andr1976/dwsim-paper](https://github.com/andr1976/dwsim-paper) (MIT, © 2021 Anders Andreasen; notice in `plant/data`), except the DWSIM 10.2.16 rerun. Product names belong to their owners, and none of them endorses this work.
+The code is under the MIT licence. Files in `plant/data` and the fluid in `plant/fluid.json` come from [andr1976/dwsim-paper](https://github.com/andr1976/dwsim-paper) (MIT, © 2021 Anders Andreasen; notice in `plant/data`), except the DWSIM 10.2.16 rerun. The column specification and its printed results are facts quoted from AspenTech's guide; no text or figures are copied. Product names belong to their owners, and none of them endorses this work.
